@@ -1,6 +1,6 @@
 # Preparation
 ### Prerequisite
-* A Windows PC
+* A Windows PC (Windows 7 or higher)
 * A supported Lumia phone.
 * 3 GB of free storage on the PC.
 * 6 GB of free storage on the Lumia.
