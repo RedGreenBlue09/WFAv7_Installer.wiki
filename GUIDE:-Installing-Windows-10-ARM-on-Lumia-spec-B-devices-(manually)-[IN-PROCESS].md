@@ -17,4 +17,4 @@ This is a guide to install Windows 10 ARM desktop on your Lumia phones. Before c
 * Microsoft Lumia 950 XL (Not recommended)
 ### More things to note
 * Microsoft have no support for this. All of the material here is discovered and maintained by the community. So, expect a lot of things to break.
-* What I'm referring as **Windows 10 ARM** is not **Windows on ARM** (WOA). This is a leaked build of Windows, built for ARMv7 32-bit architecture (not ARM64),.
+* What I'm referring as **Windows 10 ARM** is not **Windows on ARM** (WOA). This is a leaked build of Windows, built for ARM 32-bit architecture (not ARM64). It is built but not published by Microsoft.
