@@ -19,7 +19,10 @@ Where `<MainOS>` is your MainOS's drive letter. Wait for the command to finish a
 
 ***
 Right click the new `Unallocated` block, select `New Simple Volume`. A new dialog will open.  
-`Next`, `Next`, `Next`, then you meet this screen:
+`Next`, `Next`, then you meet this screen:
+
+<img src="https://user-images.githubusercontent.com/59783856/180178775-632ba3c8-6251-454d-a226-17555795993a.png" alt="Shrink3" width="512"/>
+
 
 <img src="https://user-images.githubusercontent.com/59783856/180167405-a5a7b547-ecb1-4deb-90f4-e7c9bbaf348d.png" alt="Shrink3" width="512"/>
 
@@ -28,4 +31,4 @@ Then `Next`, `Finish`.
 
 ***
 At this point, you are ready to move on to the next part.
-# The next part: 
+# The next part: [Install Windows 10 ARM to the Lumia](https://github.com/RedGreenBlue09/WFAv7_Installer/wiki/Install-Windows-10-ARM-to-the-Lumia)
