@@ -40,4 +40,26 @@ bcdedit /store "%bcdLoc%" /set "{bootmgr}" "testsigning" Yes %Logger%
 bcdedit /store "%bcdLoc%" /set "{bootmgr}" "timeout" 5 %Logger%
 bcdedit /store "%bcdLoc%" /set "{bootmgr}" "displaybootmenu" Yes %SevLogger%
 ```
-Press `enter`.
+Press `enter`. Please keep this command prompt for the next step.
+
+# Finishing touches
+This step is also important. If you don't do it, Windows Setup will fail.
+
+Type in the Administrator command prompt:
+```batch
+md %MainOS%\EFIESP\EFI\Microsoft\Recovery\
+bcdedit /createstore %MainOS%\EFIESP\EFI\Microsoft\Recovery\BCD
+```
+Press `enter`.  
+Then type (line by line):
+```
+diskpart
+sel vol <MainOSLetter>:\EFIESP
+set id=c12a7328-f81f-11d2-ba4b-00a0c93ec93b
+```
+
+Replace `<MainOSLetter>` with the drive letter of MainOS.
+
+At this point, you are ready to move on to the next part.
+
+# The next part: 
