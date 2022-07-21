@@ -21,7 +21,10 @@ If everything succeeds, it will send you to the Desktop. You can play there for 
 
 # Enable dual-boot and more functionalities
 ### Reboot back to Mass storage mode
-Now, on the PC, open WPinternals. Go to `Manual mode` tab. Click `interrupt the boot-process`.  
+Now, on the PC, open WPinternals. Go to `Manual mode` tab. Click `interrupt the boot-process`.
+
+[IMAGE]
+
 Connect the phone to the PC, then reboot the phone.  
 After the NOKIA logo, your phone will be in Flash mode.
 Go to `Manual mode` tab, then select `Switch to Mass-Storage-mode`
