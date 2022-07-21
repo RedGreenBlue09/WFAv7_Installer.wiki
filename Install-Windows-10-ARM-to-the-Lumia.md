@@ -38,3 +38,16 @@ cd "<CopiedText>"
 dism /Image:"<Windows10Volume>:\" /Add-Driver /Driver:".\" /Recurse
 ```
 Where `<CopiedText>` is the text copied in the previous step. `<Windows10Volume>` is the drive letter of the Windows 10 ARM partition.
+
+For example:
+
+```batch
+cd "C:\Users\HomePC\Downloads\master\Drivers\Lumia930"
+dism /Image:"F:\" /Add-Driver /Driver:".\" /Recurse
+```
+
+Press `enter` and wait for the command to complete. If nothing went wrong, the command will write `The operation completed successfully.`
+
+At this point, you are ready to move on to the next part.
+
+# The next part: 
