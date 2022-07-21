@@ -40,3 +40,10 @@ assign mount=<Windows10Letter>:\EFIESP
 Replace `<MainOSLetter>` with the drive letter of MainOS. <Windows10Letter> is the letter of Windows 10 ARM partition.
 
 Press `enter`.  
+
+### Reboot an enjoy
+On the phone, hold `Volume Down + Power` at the same time until the phone vibrates.
+
+At the boot menu:
+* Press `Volume Up` to boot Windows 10 ARM.
+* Press `Volume Down` to boot Windows Phone.
