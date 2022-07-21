@@ -1,3 +1,3 @@
 # Guide: Installing Windows 10 ARM on Lumia spec B devices (manually)
 0. [**Introduction**](https://github.com/RedGreenBlue09/WFAv7_Installer/wiki/GUIDE:-Installing-Windows-10-ARM-on-Lumia-spec-B-devices-(manually)-(IN-PROGRESS))
-1. [**Preparation**](https://github.com/RedGreenBlue09/WFAv7_Installer/wiki/Preparation)
+1. [**Preparation**](https://github.com/RedGreenBlue09/WFAv7_Installer/wiki/Unlocking-the-bootloader)
