@@ -56,6 +56,7 @@ Then type (line by line):
 diskpart
 sel vol <MainOSLetter>:\EFIESP
 set id=c12a7328-f81f-11d2-ba4b-00a0c93ec93b
+exit
 ```
 
 Replace `<MainOSLetter>` with the drive letter of MainOS.
