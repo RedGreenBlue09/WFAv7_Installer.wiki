@@ -50,4 +50,4 @@ Press `enter` and wait for the command to complete. If nothing went wrong, the c
 
 At this point, you are ready to move on to the next part.
 
-# The next part: 
+# The next part: [Configure Windows Boot Manager](https://github.com/RedGreenBlue09/WFAv7_Installer/wiki/Configure-Windows-Boot-Manager)
