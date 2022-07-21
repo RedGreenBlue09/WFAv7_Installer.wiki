@@ -49,4 +49,4 @@ On the phone, hold `Volume Down + Power` at the same time until the phone vibrat
 
 At the boot menu:
 * Press `Volume Up` to boot Windows 10 ARM.
-* Press `Volume Down` to boot Windows Phone.
+* Do nothing to boot Windows Phone.
