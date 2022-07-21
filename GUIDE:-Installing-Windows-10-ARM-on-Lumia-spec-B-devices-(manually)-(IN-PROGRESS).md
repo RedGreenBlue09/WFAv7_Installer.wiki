@@ -26,3 +26,5 @@ This is a guide to install Windows 10 ARM desktop on your Lumia phones. Before c
 * For Lumia 950 & XL, it's recommended for you to install [Lumia WOA](https://woa-project.github.io/LumiaWOA/) instead. It is based on official Windows on ARM and has way more support & functionalities.
 * If you have any trouble, head to the [Lumia on AArch32](https://t.me/lumiaarch32) group.
 * Support for more devices is in the above group.
+
+# The next step: [Unlocking the bootloader](https://github.com/RedGreenBlue09/WFAv7_Installer/wiki/Unlocking-the-bootloader)
