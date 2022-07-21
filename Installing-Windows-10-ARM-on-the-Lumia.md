@@ -2,5 +2,7 @@
 On your PC, press `Windows + R` at the same time. The run dialog will open.  
 Type in: `diskmgmt.msc`. Press `enter`.
 
-Now, find your phone's disk in Disk Management. It will be a disk with many partitions.
-![Shrink](https://user-images.githubusercontent.com/59783856/180158043-1d5a5715-8b44-4d8c-8458-46bd53bbeff4.png)
+Now, find your phone's disk in Disk Management. It will be a disk with many partitions (parts).  
+Find the `Data` partition, then right click on it. Select `Shrink Volume...`
+
+<img src="https://user-images.githubusercontent.com/59783856/180158043-1d5a5715-8b44-4d8c-8458-46bd53bbeff4.png" alt="Shrink" width="640"/>
