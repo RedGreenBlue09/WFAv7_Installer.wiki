@@ -17,11 +17,26 @@ Just setup it like normal, with one note: Don't connect to Wi-Fi, finish the set
 
 If everything succeeds, it will send you to the Desktop. You can play there for a while, but there is still an additional step to do if you want to dual-boot.
 
-# Enable dual-boot and more functionalities
+[IMAGE]
 
+# Enable dual-boot and more functionalities
+### Reboot back to Mass storage mode
 Now, on the PC, open WPinternals. Go to `Manual mode` tab. Click `interrupt the boot-process`.  
 Connect the phone to the PC, then reboot the phone.  
 After the NOKIA logo, your phone will be in Flash mode.
+Go to `Manual mode` tab, then select `Switch to Mass-Storage-mode`
 
-Now, go to `Manual mode` tab, then select `Switch to Mass-Storage-mode`
+### Restore EFIESP & mount partitions
 
+On the PC, open Command prompt as Administrator. Type (line by line):
+Then type (line by line):
+```
+diskpart
+sel vol <MainOSLetter>:\EFIESP
+set id=ebd0a0a2-b9e5-4433-87c0-68b6b72699c7
+assign mount=<Windows10Letter>:\EFIESP
+```
+
+Replace `<MainOSLetter>` with the drive letter of MainOS. <Windows10Letter> is the letter of Windows 10 ARM partition.
+
+Press `enter`.  
