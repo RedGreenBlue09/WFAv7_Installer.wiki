@@ -39,4 +39,4 @@ Wait for your phone to boot back to Windows Phone. After that, go to `Manual mod
 
 Your phone's screen should appears black right now. `MainOS` drive should appears in File Explorer. At this point, you are ready to move on to the next part.
 
-# The next part: [Installing Windows 10 ARM on the Lumia](https://github.com/RedGreenBlue09/WFAv7_Installer/wiki/Installing-Windows-10-ARM-on-the-Lumia)
+# The next part: [Create a partition for Windows 10 ARM](https://github.com/RedGreenBlue09/WFAv7_Installer/wiki/Create-a-partition-for-Windows-10-ARM)
