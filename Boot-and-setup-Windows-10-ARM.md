@@ -37,7 +37,7 @@ set id=ebd0a0a2-b9e5-4433-87c0-68b6b72699c7
 assign mount=<Windows10Letter>:\EFIESP
 ```
 
-Replace `<MainOSLetter>` with the drive letter of MainOS. <Windows10Letter> is the letter of Windows 10 ARM partition.
+Replace `<MainOSLetter>` with the drive letter of MainOS. `<Windows10Letter>` is the letter of Windows 10 ARM partition.
 
 Press `enter`.  
 
