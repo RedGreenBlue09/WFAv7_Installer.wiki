@@ -10,7 +10,7 @@ Now, open Command prompt as Administrator. Type:
 cd "<CopiedText>"
 %Windir%\System32\dism /Apply-Image /ImageFile:".\install.wim" /Index:1 /ApplyDir:"<Windows10Volume>:\"
 ```  
-Where `<CopiedText>` is the text copied in the previous step. `<Windows10Volume>` is the drive letter of the Windows 10 ARM partition created in the previous step.
+Where `<CopiedText>` is the text copied in the previous step. `<Windows10Volume>` is the drive letter of the Windows 10 ARM partition created in the previous part.
 
 For example:
 ```batch
@@ -19,3 +19,22 @@ cd "C:\Users\HomePC\Downloads\10.0.15035.0.armfre.rs2_release.170209-1535\source
 ```  
 
 Press `enter`. Wait for the command to complete. If nothing went wrong, the command will write `The operation completed successfully.`
+
+Tip: Disable Windows Defender to speed up the speed.
+
+# Install the drivers
+### Download the drivers
+Extract `WFAv7 Driver Downloader` (aka. master.zip). Go to the folder with extracted files. Open `Driver Downloader`.  
+Select the device you wish to install (use the keyboard). Wait for the drivers to be downloaded.
+* If the download fails, your Antivirus/Firewall or your internet might be blocking it.
+
+### Install the drivers
+Navigate to `Drivers` folder, then `LumiaXXX` depends on the Lumia model you are using.  
+Click on the address bar, copy the text inside. (like you did previously)
+
+Open Command prompt as Administrator. Type:
+```batch
+cd "<CopiedText>"
+dism /Image:"<Windows10Volume>:\" /Add-Driver /Driver:".\" /Recurse
+```
+Where `<CopiedText>` is the text copied in the previous step. `<Windows10Volume>` is the drive letter of the Windows 10 ARM partition.
