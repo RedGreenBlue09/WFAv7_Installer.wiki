@@ -1,1 +1,27 @@
-(IN-PROGRESS)
+# Booting Windows 10 ARM
+Now, on the phone, hold `Volume Down + Power` at the same time until the phone vibrates.
+* If after 15 seconds the phone doesn't vibrate/reboot, try that again. If it's still not working, you may have bricked the phone.
+
+After the NOKIA logo, Windows Boot Manager will appears.  
+Now, quickly press `Volume Up` to boot Windows 10 ARM.
+
+[IMAGE]
+
+***
+The phone will reboot multiple times. Each time, you have to press `Volume Up` at the boot menu.
+
+# Setting up OOBE
+Just setup it like normal, with one note: Don't connect to Wi-Fi, finish the setup first. It will fall into an error loop if you are connected to Wi-Fi.
+
+[IMAGE]
+
+If everything succeeds, it will send you to the Desktop. You can play there for a while, but there is still an additional step to do if you want to dual-boot.
+
+# Enable dual-boot and more functionalities
+
+Now, on the PC, open WPinternals. Go to `Manual mode` tab. Click `interrupt the boot-process`.  
+Connect the phone to the PC, then reboot the phone.  
+After the NOKIA logo, your phone will be in Flash mode.
+
+Now, go to `Manual mode` tab, then select `Switch to Mass-Storage-mode`
+
