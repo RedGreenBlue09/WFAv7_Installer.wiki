@@ -6,16 +6,16 @@ Navigate to the folder which you extracted the files to. Go to `Sources`. Click 
 
 ***
 Now, open Command prompt as Administrator. Type:  
-```
+```batch
 cd "<CopiedText>"
-%Windir%\System32\dism /Apply-Image /ImageFile:".\install.wim" /Index:1 /ApplyDir:<Windows10Volume>:\
+%Windir%\System32\dism /Apply-Image /ImageFile:".\install.wim" /Index:1 /ApplyDir:"<Windows10Volume>:\"
 ```  
 Where `<CopiedText>` is the text copied in the previous step. `<Windows10Volume>` is the drive letter of the Windows 10 ARM partition created in the previous step.
 
 For example:
-```
+```batch
 cd "C:\Users\HomePC\Downloads\10.0.15035.0.armfre.rs2_release.170209-1535\sources"
-%Windir%\System32\dism /Apply-Image /ImageFile:".\install.wim" /Index:1 /ApplyDir:F:\
+%Windir%\System32\dism /Apply-Image /ImageFile:".\install.wim" /Index:1 /ApplyDir:"F:\"
 ```  
 
 Press `enter`. Wait for the command to complete. If nothing went wrong, the command will write `The operation completed successfully.`
