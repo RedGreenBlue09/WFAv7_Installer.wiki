@@ -4,3 +4,4 @@
 1. [**Unlocking the bootloader**](https://github.com/RedGreenBlue09/WFAv7_Installer/wiki/Unlocking-the-bootloader)
 2. [**Create a partition for Windows 10 ARM**](https://github.com/RedGreenBlue09/WFAv7_Installer/wiki/Create-a-partition-for-Windows-10-ARM)
 3. [**Install Windows 10 ARM to the Lumia**](https://github.com/RedGreenBlue09/WFAv7_Installer/wiki/Install-Windows-10-ARM-to-the-Lumia)
+4. [**Configure Windows Boot Manager**](https://github.com/RedGreenBlue09/WFAv7_Installer/wiki/Configure-Windows-Boot-Manager)
