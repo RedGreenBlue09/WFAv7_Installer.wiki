@@ -31,6 +31,8 @@ Go to `Manual mode` tab, then select `Switch to Mass-Storage-mode`
 
 ### Restore EFIESP & mount partitions
 
+Go to Windows 10 ARM partition. Create a new folder named `EFIESP`.
+
 On the PC, open Command prompt as Administrator. Type (line by line):
 Then type (line by line):
 ```
