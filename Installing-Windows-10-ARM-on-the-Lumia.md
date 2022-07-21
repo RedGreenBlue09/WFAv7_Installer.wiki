@@ -12,3 +12,11 @@ Enter the space you wish for your Windows 10 ARM partition. I suggests at least 
 
 <img src="https://user-images.githubusercontent.com/59783856/180164715-59db6299-f4d4-4a06-b8dc-eeccb8f39bd1.png" alt="Shrink2" width="512"/>
 
+***
+Right click the new `Unallocated` block, select `New Simple Volume`. A new dialog will open.  
+`Next`, `Next`, `Next`, then you meet this screen:
+
+<img src="https://user-images.githubusercontent.com/59783856/180167405-a5a7b547-ecb1-4deb-90f4-e7c9bbaf348d.png" alt="Shrink3" width="512"/>
+
+`File system` must be NTFS. Tick `Perform a quick format` if unticked.  
+Then `Next`, `Finish`.
