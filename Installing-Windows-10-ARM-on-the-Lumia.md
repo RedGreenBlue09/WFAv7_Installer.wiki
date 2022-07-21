@@ -41,7 +41,13 @@ cd "<CopiedText>"
 ```  
 Where `<CopiedText>` is the text copied in the previous step. `<Windows10Volume>` is the drive letter of the Windows 10 ARM partition created in the previous step.
 
-Wait for the command to complete. If nothing went wrong, the command will write `The operation completed successfully.`
+For example:
+```
+cd "C:\Users\HomePC\Downloads\10.0.15035.0.armfre.rs2_release.170209-1535\sources"
+%Windir%\System32\dism /Apply-Image /ImageFile:".\install.wim" /Index:1 /ApplyDir:F:\
+```  
+
+Press `enter`. Wait for the command to complete. If nothing went wrong, the command will write `The operation completed successfully.`
 
 ***
 At this point, you are ready to move on to the next part.
