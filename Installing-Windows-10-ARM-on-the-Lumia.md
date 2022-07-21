@@ -12,6 +12,10 @@ Enter the space you wish for your Windows 10 ARM partition. I suggests at least 
 
 <img src="https://user-images.githubusercontent.com/59783856/180164715-59db6299-f4d4-4a06-b8dc-eeccb8f39bd1.png" alt="Shrink2" width="512"/>
 
+Click `Shrink`.
+* If it say something like `Cannot shrink a partition containing errors.`, open Command prompt as Administrator.  
+Type this: `Chkdsk /f <MainOS>:\Data`  
+Where `<MainOS>` is your MainOS's drive letter. Wait for the command to finish and retry the above steps.
 ***
 Right click the new `Unallocated` block, select `New Simple Volume`. A new dialog will open.  
 `Next`, `Next`, `Next`, then you meet this screen:
