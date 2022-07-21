@@ -37,4 +37,4 @@ Wait for your phone to boot back to Windows Phone. After that, go to "Manual mod
 
 [IMAGE]
 
-Your phone's screen should appears black right now. MainOS drive should appears in File Explorer. At this point, you are ready to go to the next step.
+Your phone's screen should appears black right now. "MainOS" drive should appears in File Explorer. At this point, you are ready to go to the next step.
