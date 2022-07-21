@@ -19,7 +19,7 @@ Read through the Getting Started tab. Don't miss anything.
 ### Download the firmware
 On the Lumia, boot into Windows Phone. Connect the device to your computer. If nothing went wrong, your phone should be connected to the PC and appears in WPinternals' "Info" tab.
 
-Go to "Download" tab. In the "Model" section, the info should be all filled in since the Lumia is connected. Click "Search", then "Download All"
+Go to "Download" tab. In the "Model" section, the infos should be all filled in since the Lumia is connected. Click "Search", then "Download All"
 
 [IMAGE]
 
