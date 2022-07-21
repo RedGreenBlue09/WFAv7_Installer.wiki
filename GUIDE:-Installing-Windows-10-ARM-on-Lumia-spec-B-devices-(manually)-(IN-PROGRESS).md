@@ -1,5 +1,5 @@
 # Introduction
-![Windows 10 ARM running on Lumia 930](https://github.com/RedGreenBlue09/Assets/raw/master/W10ARM-Desktop.jpg)
+![W10ARM-Desktop](https://user-images.githubusercontent.com/59783856/180158258-5f3adf34-2859-4cb6-8b7f-101392db36f6.jpg)
 
 This is a guide to install Windows 10 ARM desktop on your Lumia phones. Before continuing, please read all of the sections below:
 
