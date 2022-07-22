@@ -63,4 +63,4 @@ Replace `<MainOSLetter>` with the drive letter of MainOS.
 
 At this point, you are ready to move on to the next part.
 
-# The next part: 
+# The next part: [Boot and setup Windows 10 ARM](https://github.com/RedGreenBlue09/WFAv7_Installer/wiki/Boot-and-setup-Windows-10-ARM)
