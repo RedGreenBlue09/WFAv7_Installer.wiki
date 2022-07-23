@@ -1,4 +1,4 @@
-Note: This page is made for [this guide](https://github.com/RedGreenBlue09/WFAv7_Installer/wiki/GUIDE:-Installing-Windows-10-ARM-on-Lumia-(manually)).
+Note: this page is made for [this guide](https://github.com/RedGreenBlue09/WFAv7_Installer/wiki/GUIDE:-Installing-Windows-10-ARM-on-Lumia-(manually)).
 # Which apps can I use on Windows 10 ARM?
 * 32-bit ARM (ARM) `.exe` programs.
 * Windows RT `.exe` programs.
