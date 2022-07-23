@@ -25,7 +25,7 @@ Reboot phone.
 This only works on Windows Phone 8.1. You can do this workaround for Windows 10 Mobile:  
 Replace <MainOS>:\EFIESP\Windows\System32\Boot\mobilestartup.efi with the one from Windows Phone 8.1. Extract it from the FFU for example (use WPinternals dump feature).
 
-### For both 10 and 8.1
+### For both 10 and 8.1 (not recommended)
 Reboot to mass storage mode.  
 On your PC, open Command prompt as Administrator, then type:
 ```batch
