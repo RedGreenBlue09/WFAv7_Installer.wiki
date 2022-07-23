@@ -1,4 +1,4 @@
-Note: This page is made for [this guild](https://github.com/RedGreenBlue09/WFAv7_Installer/wiki/GUIDE:-Installing-Windows-10-ARM-on-Lumia-(manually)).
+Note: This page is made for [this guide](https://github.com/RedGreenBlue09/WFAv7_Installer/wiki/GUIDE:-Installing-Windows-10-ARM-on-Lumia-(manually)).
 # Which apps can I use on Windows 10 ARM?
 * 32-bit ARM (ARM) `.exe` programs.
 * Windows RT `.exe` programs.
@@ -49,3 +49,5 @@ Copy the store link, paste to the above web page to get the appx and dependencie
 
 # Desktop apps for Windows 10 ARM
 There are a few of them here: [Dropbox](https://www.dropbox.com/sh/uwv9y1i2zo0v3ho/AAACJU5iwPVneRH1QGD1dVZea) | [XDA-Developers](https://forum.xda-developers.com/t/desktop-apps-ported-to-windows-rt.2092348/)
+
+# Next: [Frequently met issues](https://github.com/RedGreenBlue09/WFAv7_Installer/wiki/Frequently-met-issues)
