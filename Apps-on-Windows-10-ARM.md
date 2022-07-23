@@ -41,7 +41,7 @@ The Microsoft Store works on Windows 10 ARM, but it's very unstable. With my exp
 
 If you get sad face and an error, try [resetting it's data](https://www.hwtogeek.com/264824/how-to-reset-an-apps-data-on-windows-10/).
 
-If that's still not work, try resetting it's data and install this store appx: [OneDrive](https://1drv.ms/u/s!Am6kSQXnG1r6gv5cbEL-SZuxyA8t6g?e=1U9yct)
+If that still not work, try resetting it's data and install this store appx: [OneDrive](https://1drv.ms/u/s!Am6kSQXnG1r6gv5cbEL-SZuxyA8t6g?e=1U9yct)
 
 # Download APPX without Microsoft Store
 Visit this page: https://store.rg-adguard.net  
