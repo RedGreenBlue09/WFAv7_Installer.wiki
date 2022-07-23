@@ -43,6 +43,6 @@ If you get sad face and an error, try [resetting it's data](https://www.hwtogeek
 
 If that still not work, try resetting it's data and install this store appx: [OneDrive](https://1drv.ms/u/s!Am6kSQXnG1r6gv5cbEL-SZuxyA8t6g?e=1U9yct)
 
-# Download appx without Microsoft Store
+# Download APPX without Microsoft Store
 Visit this page: https://store.rg-adguard.net/  
 Copy the store link, paste to the above web page to get the appx and dependencies. Make sure that it meets the requirements shown in [Which apps can I use on Windows 10 ARM?](#Which-apps-can-I-use-on-Windows-10-ARM?).
