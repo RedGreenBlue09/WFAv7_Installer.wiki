@@ -7,4 +7,4 @@
 4. [**Configure Windows Boot Manager**](https://github.com/RedGreenBlue09/WFAv7_Installer/wiki/Configure-Windows-Boot-Manager)
 5. [**Boot and setup Windows 10 ARM**](https://github.com/RedGreenBlue09/WFAv7_Installer/wiki/Boot-and-setup-Windows-10-ARM)
 # Using Windows 10 ARM
-1. [**Apps on Windows 10 ARM**](https://github.com/RedGreenBlue09/WFAv7_Installer/wiki/Apps-on-Windows-10-ARM)
+* [**Apps on Windows 10 ARM**](https://github.com/RedGreenBlue09/WFAv7_Installer/wiki/Apps-on-Windows-10-ARM)
