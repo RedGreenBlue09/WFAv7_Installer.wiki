@@ -32,7 +32,7 @@ For example:
 Add-AppxPackage -Path "C:\Users\Lumia\Downloads\AppInstaller2\Apps\Microsoft.NET.Native.Runtime.1.7.appx"
 ```
 
-You will need to install `.NET Native & Framework`, `VCLibs` and `Microsoft.Advertising.Xaml` before installing other apps. Overwise, it may errors.
+You will need to install all `.NET Native & Framework`, `VCLibs` and `Microsoft.Advertising.Xaml` before installing other apps. Overwise, it may errors.
 
 # Using the Microsoft Store
 The Microsoft Store works on Windows 10 ARM, but it's very unstable. With my experience, don't:
