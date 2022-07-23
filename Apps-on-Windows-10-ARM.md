@@ -37,7 +37,7 @@ You will need to install `.NET Native & Framework`, `VCLibs` and `Microsoft.Adve
 # Using the Microsoft Store
 The Microsoft Store works on Windows 10 ARM, but it's very unstable. With my experience, don't:
 * Log in to your Microsoft Account.
-* Update the store (disable automatic update).
+* Update the store (disable automatic update to prevent this).
 
 If you get sad face and an error, try [resetting it's data](https://www.hwtogeek.com/264824/how-to-reset-an-apps-data-on-windows-10/).
 
