@@ -22,7 +22,7 @@ bcdedit /store "<MainOS>:\EFIESP\EFI\Microsoft\Boot\BCD" /set {globalsettings} o
 
 Reboot phone.
 
-This only works on Windows Phone 8.1. You can do this workaround for Windows 10 Mobile:  
+This only works on Windows Phone 8.1. You can do this to workaround for Windows 10 Mobile:  
 Replace <MainOS>:\EFIESP\Windows\System32\Boot\mobilestartup.efi with the one from Windows Phone 8.1. Extract it from the FFU for example (use WPinternals dump feature).
 
 ### For both 10 and 8.1 (not recommended)
