@@ -8,4 +8,4 @@
 5. [**Boot and setup Windows 10 ARM**](https://github.com/RedGreenBlue09/WFAv7_Installer/wiki/Boot-and-setup-Windows-10-ARM)
 # Using Windows 10 ARM
 * [**Apps on Windows 10 ARM**](https://github.com/RedGreenBlue09/WFAv7_Installer/wiki/Apps-on-Windows-10-ARM)
-* 
+* [**More tweaks**](https://github.com/RedGreenBlue09/WFAv7_Installer/wiki/More-tweaks)
