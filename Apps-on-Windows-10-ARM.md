@@ -16,9 +16,9 @@ However, it will crash if the graphics driver is not installed.
 
 [IMAGE]
 
-# Essential UWP apps
+# Installing essential UWP apps
 Photos, Groove Music, Movies & TV and other apps are not included with this Windows 10.  
-You can get them here: [AppInstaller2.7z](https://github.com/RedGreenBlue09/WFAv7_Installer/releases/tag/1.0)  
+You can get them here: [AppInstaller2.7z](https://github.com/RedGreenBlue09/WFAv7_Installer/releases/tag/1.0) (skip to AppInstaller section)  
 You can download using Microsoft Edge or copy from your PC with Mass Storage Mode. Read the manual before using.
 
 ### Installing manually
@@ -33,3 +33,16 @@ Add-AppxPackage -Path "C:\Users\Lumia\Downloads\AppInstaller2\Apps\Microsoft.NET
 ```
 
 You will need to install `.NET Native & Framework`, `VCLibs` and `Microsoft.Advertising.Xaml` before installing other apps. Overwise, it may errors.
+
+# Using the Microsoft Store
+The Microsoft Store works on Windows 10 ARM, but it's very unstable. With my experience, don't:
+* Log in to your Microsoft Account.
+* Update the store (disable automatic update).
+
+If you get sad face and an error, try [resetting it's data](https://www.hwtogeek.com/264824/how-to-reset-an-apps-data-on-windows-10/).
+
+If that still not work, try resetting it's data and install this store appx: [OneDrive](https://1drv.ms/u/s!Am6kSQXnG1r6gv5cbEL-SZuxyA8t6g?e=1U9yct)
+
+# Download appx without Microsoft Store
+Visit this page: https://store.rg-adguard.net/  
+Copy the store link, paste to the above web page to get the appx and dependencies. Make sure that it meets the requirements shown in [Which apps can I use on Windows 10 ARM?](#Which-apps-can-I-use-on-Windows-10-ARM?).
