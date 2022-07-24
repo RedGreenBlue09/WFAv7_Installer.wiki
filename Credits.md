@@ -1,1 +1,8 @@
-(IN-PROGRESS)
+# Thanks to:
+* **Microsoft, Qualcomm, Nokia**  | _This project is not possible without them._
+* **@Heathcliff74 (aka. Heathcliff74)** | _The original writer of WPinternals._
+* **@gus33000 (Gustave Monce)** | _The biggest contributor to this project._
+* **@theR4K (Roman Masanin)**
+* **@imbushuo**
+* **The Lumia AArch32 telegram group** | _A lot of useful tips & advices._
+* **Other people who has contributed to this.**
