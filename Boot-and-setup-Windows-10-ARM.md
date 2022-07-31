@@ -5,7 +5,7 @@ Now, on the phone, hold `Volume Down + Power` at the same time until the phone v
 After the NOKIA logo, Windows Boot Manager will appears.  
 Now, quickly press `Volume Up` to boot Windows 10 ARM.
 
-[IMAGE]
+![IMAGE]()
 
 ***
 The phone will reboot multiple times. Each time, you have to press `Volume Up` at the boot menu.
@@ -13,17 +13,27 @@ The phone will reboot multiple times. Each time, you have to press `Volume Up` a
 # Setting up OOBE
 Just setup it like normal, with one note: Don't connect to Wi-Fi, finish the setup first. It will fall into an error loop if you are connected to Wi-Fi.
 
-[IMAGE]
+![IMAGE]()
+
+***
+**Lumia 1520: If touch behaves flipped:**
+
+> Reboot to mass storage mode. Open Registry Editor on your computer. click on `HKEY_LOCAL_MACHINE`.   
+> Navigate: `File > Load Hive`, then navigate to `Windows10 drive\Windows\System32\config` and select `system`. Type `RTSYSTEM` and enter.
+>
+> In Registry Editor, navigate to `HKEY_LOCAL_MACHINE\RTSYSTEM\ControlSet001\Services\NOKIA_PANEL\Parameters\Settings`
+> Select `IsUpsideDown` and set it to `1`.
+***
 
 If everything succeeds, it will send you to the Desktop. You can play there for a while, but there is still an additional step to do if you want to dual-boot.
 
-[IMAGE]
+![IMAGE]()
 
 # Enable dual-boot and more functionalities
 ### Reboot back to Mass storage mode
 Now, on the PC, open WPinternals. Go to `Manual mode` tab. Click `interrupt the boot-process`.
 
-[IMAGE]
+![IMAGE]()
 
 Connect the phone to the PC, then reboot the phone.  
 After the NOKIA logo, your phone will be in Flash mode.
