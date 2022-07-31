@@ -19,10 +19,10 @@ Just setup it like normal, with one note: Don't connect to Wi-Fi, finish the set
 **Lumia 1520: If touch behaves flipped:**
 
 > Reboot to mass storage mode. Open Registry Editor on your computer. click on `HKEY_LOCAL_MACHINE`.   
-> Navigate: `File > Load Hive`, then navigate to `Windows10 drive\Windows\System32\config` and select `system`. Type `RTSYSTEM` and enter.
+> Choose `File > Load Hive...`, then navigate to `Windows10 drive\Windows\System32\config` and select `system`. Type `RTSYSTEM` and enter.
 >
 > In Registry Editor, navigate to `HKEY_LOCAL_MACHINE\RTSYSTEM\ControlSet001\Services\NOKIA_PANEL\Parameters\Settings`
-> Select `IsUpsideDown` and set it to `1`.
+> Select `IsUpsideDown` and set it to `1`. Click on `HKEY_LOCAL_MACHINE\RTSYSTEM` then `File > Unload Hive...`.
 ***
 
 If everything succeeds, it will send you to the Desktop. You can play there for a while, but there is still an additional step to do if you want to dual-boot.
