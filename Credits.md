@@ -5,4 +5,5 @@
 * **@theR4K (Roman Masanin)**
 * **@imbushuo**
 * **The Lumia AArch32 telegram group** | _A lot of useful tips & advices._
+* **KeithNe on Telegram** | _For the amazing images he gave me._
 * **Other people who has contributed to this.**
