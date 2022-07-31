@@ -39,7 +39,7 @@ The Microsoft Store works on Windows 10 ARM, but it's very unstable. With my exp
 * Log in to your Microsoft Account.
 * Update the store (disable automatic update to prevent this).
 
-If you get sad face and an error, try [resetting it's data](https://www.hwtogeek.com/264824/how-to-reset-an-apps-data-on-windows-10/).
+If you get sad face and an error, try [resetting it's data](https://www.howtogeek.com/264824/how-to-reset-an-apps-data-on-windows-10/).
 
 If that still not work, try resetting it's data and install this store appx: [OneDrive](https://1drv.ms/u/s!Am6kSQXnG1r6gv5cbEL-SZuxyA8t6g?e=1U9yct)
 
