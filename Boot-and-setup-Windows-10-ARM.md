@@ -5,7 +5,7 @@ Now, on the phone, hold `Volume Down + Power` at the same time until the phone v
 After the NOKIA logo, Windows Boot Manager will appears.  
 Now, quickly press `Volume Up` to boot Windows 10 ARM.
 
-![IMAGE]()
+<img src="https://user-images.githubusercontent.com/59783856/236861224-0a3b98df-4a13-48ac-a101-feb50bec7a41.jpg" width=40% height=40%>
 
 ***
 The phone will reboot multiple times. Each time, you have to press `Volume Up` at the boot menu.
@@ -27,13 +27,14 @@ Just setup it like normal, with one note: Don't connect to Wi-Fi, finish the set
 
 If everything succeeds, it will send you to the Desktop. You can play there for a while, but there is still an additional step to do if you want to dual-boot.
 
-![IMAGE]()
+<img src="https://user-images.githubusercontent.com/59783856/236862610-01f0ff78-ad17-4e09-81a1-feb902fd357f.jpg" width="432" height="576">
+<img src="https://user-images.githubusercontent.com/59783856/236862580-d4256011-7375-445e-8aaa-c22cb0c95e2f.jpg" width="768" height="576">
 
 # Enable dual-boot and more functionalities
 ### Reboot back to Mass storage mode
 Now, on the PC, open WPinternals. Go to `Manual mode` tab. Click `interrupt the boot-process`.
 
-![IMAGE]()
+<img src="https://user-images.githubusercontent.com/59783856/236864911-cedd897e-2d02-4f57-b1f5-81e1ea1e3897.png" width=60% height=60%>
 
 Connect the phone to the PC, then reboot the phone.  
 After the NOKIA logo, your phone will be in Flash mode.
