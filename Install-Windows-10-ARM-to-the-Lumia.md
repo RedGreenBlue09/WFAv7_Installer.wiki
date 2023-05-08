@@ -20,7 +20,7 @@ cd "C:\Users\HomePC\Downloads\10.0.15035.0.armfre.rs2_release.170209-1535\source
 
 Press `enter`. Wait for the command to complete. If nothing went wrong, the command will write `The operation completed successfully.`
 
-Tip: Disable Windows Defender to speed up the speed.
+Tip: Disable Windows Defender to speed up the process.
 
 # Install the drivers
 ### Download the drivers
