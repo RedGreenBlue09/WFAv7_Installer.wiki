@@ -21,6 +21,8 @@ set "bcdLoc=%MainOS%\EFIESP\EFI\Microsoft\Boot\BCD"
 Press `enter`. Then type:
 
 ```batch
+bcdedit /store "%bcdLoc%" /create %id% /d "Windows 10 ARM" /application "osloader"
+
 bcdedit /store "%bcdLoc%" /set %id% "device" "partition=%WinArm%"
 bcdedit /store "%bcdLoc%" /set %id% "osdevice" "partition=%WinArm%"
 bcdedit /store "%bcdLoc%" /set %id% "path" "\Windows\System32\winload.efi"
@@ -30,6 +32,7 @@ bcdedit /store "%bcdLoc%" /set "{default}" description "Windows Phone"
 bcdedit /store "%bcdLoc%" /set "{bootmgr}" custom:0x54000001 %id%
 bcdedit /store "%bcdLoc%" /displayorder %id% {default}
 
+bcdedit /store "%bcdLoc%" /set %id% "testsigning" Yes
 bcdedit /store "%bcdLoc%" /set %id% "bootmenupolicy" "Legacy"
 bcdedit /store "%bcdLoc%" /set %id% "detecthal" Yes
 bcdedit /store "%bcdLoc%" /set %id% "winpe" No
