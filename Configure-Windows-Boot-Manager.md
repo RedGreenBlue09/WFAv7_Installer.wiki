@@ -21,24 +21,24 @@ set "bcdLoc=%MainOS%\EFIESP\EFI\Microsoft\Boot\BCD"
 Press `enter`. Then type:
 
 ```batch
-bcdedit /store "%bcdLoc%" /set %id% "device" "partition=%WinArm%" %SevLogger%
-bcdedit /store "%bcdLoc%" /set %id% "osdevice" "partition=%WinArm%" %SevLogger%
-bcdedit /store "%bcdLoc%" /set %id% "path" "\Windows\System32\winload.efi" %SevLogger%
-bcdedit /store "%bcdLoc%" /set %id% "systemroot" "\Windows" %SevLogger%
+bcdedit /store "%bcdLoc%" /set %id% "device" "partition=%WinArm%"
+bcdedit /store "%bcdLoc%" /set %id% "osdevice" "partition=%WinArm%"
+bcdedit /store "%bcdLoc%" /set %id% "path" "\Windows\System32\winload.efi"
+bcdedit /store "%bcdLoc%" /set %id% "systemroot" "\Windows"
 
-bcdedit /store "%bcdLoc%" /set "{default}" description "Windows Phone" %Logger%
-bcdedit /store "%bcdLoc%" /set "{bootmgr}" custom:0x54000001 %id% %SevLogger%
-bcdedit /store "%bcdLoc%" /displayorder %id% {default} %Logger%
+bcdedit /store "%bcdLoc%" /set "{default}" description "Windows Phone"
+bcdedit /store "%bcdLoc%" /set "{bootmgr}" custom:0x54000001 %id%
+bcdedit /store "%bcdLoc%" /displayorder %id% {default}
 
-bcdedit /store "%bcdLoc%" /set %id% "bootmenupolicy" "Legacy" %Logger%
-bcdedit /store "%bcdLoc%" /set %id% "detecthal" Yes %Logger%
-bcdedit /store "%bcdLoc%" /set %id% "winpe" No %Logger%
-bcdedit /store "%bcdLoc%" /set %id% "ems" No %Logger%
-bcdedit /store "%bcdLoc%" /set %id% "bootdebug" No %Logger%
-bcdedit /store "%bcdLoc%" /set "{bootmgr}" "nointegritychecks" Yes %Logger%
-bcdedit /store "%bcdLoc%" /set "{bootmgr}" "testsigning" Yes %Logger%
-bcdedit /store "%bcdLoc%" /set "{bootmgr}" "timeout" 5 %Logger%
-bcdedit /store "%bcdLoc%" /set "{bootmgr}" "displaybootmenu" Yes %SevLogger%
+bcdedit /store "%bcdLoc%" /set %id% "bootmenupolicy" "Legacy"
+bcdedit /store "%bcdLoc%" /set %id% "detecthal" Yes
+bcdedit /store "%bcdLoc%" /set %id% "winpe" No
+bcdedit /store "%bcdLoc%" /set %id% "ems" No
+bcdedit /store "%bcdLoc%" /set %id% "bootdebug" No
+bcdedit /store "%bcdLoc%" /set "{bootmgr}" "nointegritychecks" Yes
+bcdedit /store "%bcdLoc%" /set "{bootmgr}" "testsigning" Yes
+bcdedit /store "%bcdLoc%" /set "{bootmgr}" "timeout" 5
+bcdedit /store "%bcdLoc%" /set "{bootmgr}" "displaybootmenu" Yes
 ```
 Press `enter`. Please keep this command prompt for the next step.
 
