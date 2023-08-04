@@ -1,4 +1,5 @@
 # Booting Windows 10 ARM
+
 Now, on the phone, hold `Volume Down + Power` at the same time until the phone vibrates.
 * If after 15 seconds the phone doesn't vibrate/reboot, try that again. If it's still not working, you may have bricked the phone.
 
@@ -11,19 +12,20 @@ Now, quickly press `Volume Up` to boot Windows 10 ARM.
 The phone will reboot multiple times. Each time, you have to press `Volume Up` at the boot menu.
 
 # Setting up OOBE
-Just setup it like normal, with one note: Don't connect to Wi-Fi, finish the setup first. It will fall into an error loop if you are connected to Wi-Fi.
 
-![IMAGE]()
+If everything is normal, you will get into the Cortana setup screen.  
+Just setup it like normal, except don't connect to Wi-Fi during the setup or it will fall into an error loop.
 
-***
-**Lumia 1520: If touch behaves flipped:**
+<details>
+  <summary>Touch flipped on Lumia 1520</summary>
 
-> Reboot to mass storage mode. Open Registry Editor on your computer. click on `HKEY_LOCAL_MACHINE`.   
-> Choose `File > Load Hive...`, then navigate to `Windows10 drive\Windows\System32\config` and select `system`. Type `RTSYSTEM` and enter.
->
-> In Registry Editor, navigate to `HKEY_LOCAL_MACHINE\RTSYSTEM\ControlSet001\Services\NOKIA_PANEL\Parameters\Settings`
-> Select `IsUpsideDown` and set it to `1`. Click on `HKEY_LOCAL_MACHINE\RTSYSTEM` then `File > Unload Hive...`.
-***
+  Reboot to mass storage mode. Open Registry Editor on your computer. click on `HKEY_LOCAL_MACHINE`.   
+  Choose `File > Load Hive...`, then navigate to `Windows10 drive\Windows\System32\config` and select `system`. Type `RTSYSTEM` and enter.
+ 
+  In Registry Editor, navigate to `HKEY_LOCAL_MACHINE\RTSYSTEM\ControlSet001\Services\NOKIA_PANEL\Parameters\Settings`
+  Select `IsUpsideDown` and set it to `1`. Click on `HKEY_LOCAL_MACHINE\RTSYSTEM` then `File > Unload Hive...`.
+
+</details>
 
 If everything succeeds, it will send you to the Desktop. You can play there for a while, but there is still an additional step to do if you want to dual-boot.
 
@@ -31,7 +33,9 @@ If everything succeeds, it will send you to the Desktop. You can play there for 
 <img src="https://user-images.githubusercontent.com/59783856/236862580-d4256011-7375-445e-8aaa-c22cb0c95e2f.jpg" width="768" height="576">
 
 # Enable dual-boot and more functionalities
+
 ### Reboot back to Mass storage mode
+
 Now, on the PC, open WPinternals. Go to `Manual mode` tab. Click `interrupt the boot-process`.
 
 <img src="https://user-images.githubusercontent.com/59783856/236864911-cedd897e-2d02-4f57-b1f5-81e1ea1e3897.png" width=60% height=60%>
@@ -59,6 +63,7 @@ Replace `<MainOSLetter>` with the drive letter of MainOS. `<Windows10Letter>` is
 Press `enter`.  
 
 ### Reboot an enjoy
+
 On the phone, hold `Volume Down + Power` at the same time until the phone vibrates.
 
 At the boot menu:
