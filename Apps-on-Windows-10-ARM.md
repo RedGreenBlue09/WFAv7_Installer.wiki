@@ -56,4 +56,4 @@ Copy the store link, paste to the above web page to get the appx and dependencie
 
 There are a few of them here: [Dropbox](https://www.dropbox.com/sh/uwv9y1i2zo0v3ho/AAACJU5iwPVneRH1QGD1dVZea) | [XDA-Developers](https://forum.xda-developers.com/t/desktop-apps-ported-to-windows-rt.2092348/)
 
-# Next: [common issues](https://github.com/RedGreenBlue09/WFAv7_Installer/wiki/Common-issues)
+# Next: [More tweaks](https://github.com/RedGreenBlue09/WFAv7_Installer/wiki/More-tweaks)
