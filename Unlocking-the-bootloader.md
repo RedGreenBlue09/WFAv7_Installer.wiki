@@ -1,4 +1,5 @@
 # Preparation
+
 For this whole guide, you will need the following requirements:
 * A Windows PC (Windows 7 or higher).
 * A supported Lumia phone.
@@ -12,31 +13,42 @@ You need the following programs/resources:
 * [WFAv7 Driver Downloader](https://github.com/RedGreenBlue09/WFAv7_Installer/archive/refs/heads/master.zip)
 
 # Unlocking the bootloader
+
 ### Getting started
+
 Now, extract and open WPinternals. Remember to extract all files in the zip to the same folder. The program will not work properly if a file is missing.  
-Read through the `Getting Started` tab. Don't miss anything.
+Carefully read through the `Getting Started` page.
 
-### Download the firmware
-On the Lumia, boot into Windows Phone. Connect the device to your computer. If nothing went wrong, your phone should be connected to the PC and appears in WPinternals' `Info` tab.
+### Download firmware
 
-Go to `Download` tab. In the `Model` section, the infos should be all filled in since the Lumia is connected. Click `Search`, then `Download All`
+On the Lumia, boot into Windows Phone. Connect the device to your computer, your phone information should appear in the `Info` page.  
+Go to `Download` page. In the `Model` section, click `Search`, then `Download all`.
 
-[IMAGE]
+<img src="https://github.com/RedGreenBlue09/WFAv7_Installer/assets/59783856/46ff57fe-cce3-4934-8ffa-91200c217a06" alt="Download page" width="800"/>
+
+In case you are unable to download, or the download is too slow: [LumiaFirmware](https://lumiafirmware.com)
 
 ### Do the unlocking
-Go to `Unlock bootloader` tab.
-* If it ask you for a donor FFU: Visit LumiaFirmware.com, find an FFU with firmware version `10.0.10586.318` or any of the supported showed in `Getting started`. It doesn't have to be your phone's FFU. Searching Lumia 950 or XL for good results.  
-Download the FFU to your PC. Now, click `Select an FFU-image with supported OS-version`, select the recently downloaded FFU.
 
-[IMAGE]
+Go to `Unlock bootloader` page.
 
-Click `Unlock`. The unlocking process will reboot your phone many many times. Do not disconnect the phone during the unlocking process. Wait until it shows "finished".
+<details>
+  <summary>Donor FFU</summary>
+
+  Visit [LumiaFirmware](https://lumiafirmware.com), find an FFU that has a supported version showed in `Getting started` (it could be other phone FFUs).  
+  Pick Lumia 950 or XL with version `10.0.10586.318` for good results.
+
+</details>
+
+<img src="https://github.com/RedGreenBlue09/WFAv7_Installer/assets/59783856/c4f4bbf6-dda4-4376-9387-279424fb3cfc" alt="Unlock bootloader page" width="800"/>
+
+Click `Unlock`. The unlocking process will reboot your phone many many times, do not disconnect the phone. Wait until it shows "finished".
 
 # Reboot to Mass Storage mode
 Wait for your phone to boot back to Windows Phone. After that, go to `Manual mode`, then select `Switch to Mass-Storage-mode`.
 
-[IMAGE]
+<img src="https://github.com/RedGreenBlue09/WFAv7_Installer/assets/59783856/ef20c08c-ef59-4ad3-81ab-c7dbfd69bae1" alt="Manual mode page" width="800"/>
 
-Your phone's screen should appears black right now. `MainOS` drive should appears in File Explorer. At this point, you are ready to move on to the next part.
+Your phone's screen should appear black right now. `MainOS` drive should appears in File Explorer. At this point, you are ready to move on to the next part.
 
 # The next part: [Create a partition for Windows 10 ARM](https://github.com/RedGreenBlue09/WFAv7_Installer/wiki/Create-a-partition-for-Windows-10-ARM)
