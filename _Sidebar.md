@@ -11,7 +11,7 @@
 # Using Windows 10 ARM
 * [**Apps on Windows 10 ARM**](https://github.com/RedGreenBlue09/WFAv7_Installer/wiki/Apps-on-Windows-10-ARM)
 * [**More tweaks**](https://github.com/RedGreenBlue09/WFAv7_Installer/wiki/More-tweaks)
-* [**Frequently met issues**]()
+* [**Common issues**]()
 
 #
 * [Credits](https://github.com/RedGreenBlue09/WFAv7_Installer/wiki/Credits)
