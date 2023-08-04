@@ -14,8 +14,6 @@ Note: this page is made for [this guide](https://github.com/RedGreenBlue09/WFAv7
 A working old Microsoft Edge is included with Windows 10 ARM.  
 However, it will crash if the graphics driver is not installed.
 
-[IMAGE]
-
 # Installing essential UWP apps
 Photos, Groove Music, Movies & TV and other apps are not included with this Windows 10.  
 You can get them here: [AppInstaller2.7z](https://github.com/RedGreenBlue09/WFAv7_Installer/releases/tag/1.0) (skip to AppInstaller section)  
