@@ -1,6 +1,7 @@
 # Thanks to:
-* **Microsoft, Qualcomm, Nokia**  | _This project is not possible without them._
-* **@ReneLergner (aka. Heathcliff74)** | _The original writer of WPinternals._
+
+* **Microsoft, Qualcomm, Nokia**  | _This project wouldn't be possible without them._
+* **@ReneLergner (aka. Heathcliff74)** | _The original author of WPinternals._
 * **@gus33000 (Gustave Monce)** | _The biggest contributor to this project._
 * **@theR4K (Roman Masanin)**
 * **@imbushuo**
