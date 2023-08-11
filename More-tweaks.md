@@ -14,7 +14,7 @@ slmgr /skms zhang.yt
 Navigate to `C:\Windows\System32`. Find the file `LicensingUI.exe`.  
 [Take ownership, grant permissions](https://www.windowscentral.com/how-take-ownership-files-and-folders-windows-10) and delete the file.
 
-# Enable offline charging
+# Enable offline charging (dual-boot only)
 
 ### Offline charging
 
