@@ -38,7 +38,7 @@ If everything succeeds, it will send you to the Desktop. You can play there for 
 
 Now, on the PC, open WPinternals. Go to `Manual mode` tab. Click `interrupt the boot-process`.
 
-<img src="https://user-images.githubusercontent.com/59783856/236864911-cedd897e-2d02-4f57-b1f5-81e1ea1e3897.png" width=60% height=60%>
+<img src="https://user-images.githubusercontent.com/59783856/236864911-cedd897e-2d02-4f57-b1f5-81e1ea1e3897.png" width=75% height=75%>
 
 Connect the phone to the PC, then reboot the phone.  
 After the NOKIA logo, your phone will be in Flash mode.
@@ -62,7 +62,7 @@ Replace `<MainOSLetter>` with the drive letter of MainOS. `<Windows10Letter>` is
 
 Press `enter`.  
 
-### Reboot an enjoy
+### Reboot and enjoy
 
 On the phone, hold `Volume Down + Power` at the same time until the phone vibrates.
 
