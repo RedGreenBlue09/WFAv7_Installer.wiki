@@ -14,9 +14,9 @@ slmgr /skms zhang.yt
 Navigate to `C:\Windows\System32`. Find the file `LicensingUI.exe`.  
 [Take ownership, grant permissions](https://www.windowscentral.com/how-take-ownership-files-and-folders-windows-10) and delete the file.
 
-# Enable offline charging (dual-boot only)
+# Enable offline charging
 
-### Offline charging
+### Offline charging (dual-boot only)
 
 This method enables the phone to charge without booting into Windows. Only works if you shut down from Windows Phone.
 
