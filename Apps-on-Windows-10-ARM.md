@@ -1,4 +1,5 @@
-Note: this page is made for [this guide](https://github.com/RedGreenBlue09/WFAv7_Installer/wiki/GUIDE:-Installing-Windows-10-ARM-on-Lumia-(manually)).
+Note: this page is made for [this guide](https://github.com/RedGreenBlue09/WFAv7_Installer/wiki/GUIDE:-Installing-Windows-10-ARM-on-Lumia-(manually)).  
+Also checkout this amazing documentation: https://betawiki.net/wiki/Windows_10_build_15035
 
 # Which apps can I use on Windows 10 ARM?
 
