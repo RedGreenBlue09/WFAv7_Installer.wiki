@@ -8,7 +8,7 @@ Also checkout this amazing documentation: https://betawiki.net/wiki/Windows_10_b
 * UWP (Modern) apps can be installed if:
 
   * Platform is 32-bit ARM (ARM).
-  * Target is Desktop (Windows 10 Mobile or HoloLens apps will not install).
+  * Target is Desktop or Universal (Mobile or HoloLens apps will not install).
   * Minimum supported version 1607 or lower (or build 10.0.15035.0 or lower).
 
 * x86, x64 or ARM64 apps will **not** run on Windows 10 ARM.
