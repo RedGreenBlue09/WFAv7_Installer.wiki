@@ -4,6 +4,7 @@
 |---------------------------------|---------------------------------------|
 | Lumia 2520                      | Can't unlock the bootloader           |
 | Lumia 928                       | Can't boot to mass storage mode       |
+| Lumia 822                       | Can't unlock the bootloader           |
 | Lumia 810                       | Can't unlock the bootloader           |
 | Lumia 530                       | 4 GB of internal storage is too small |
 | Windows Phone 7                 | Incompatible bootloader & hardware    |
@@ -39,7 +40,6 @@ Need a working HimaxTouch driver.
 | Lumia 920    |✔️    |✔️     |✔️     |❌        |✔️   |⚪     |✔️         |✔️       |✔️❔    |❔          |❔       |
 | Lumia 920T   |✔️❔  |❔     |❌❔   |❔        |❔   |❌     |❌❔       |✔️❔     |❔      |❔          |❔       |
 | Lumia 830    |✔️    |✔️     |✔️     |✔️        |✔️   |✔️     |✔️         |✔️       |✔️      |✔️❔        |✔️❔     |
-| Lumia 822    |✔️❔  |❔     |❌❔   |❔        |❔   |❌     |❌❔       |✔️❔     |❔      |❔          |❔       |
 | Lumia 820    |✔️❔  |❔     |❌❔   |❔        |❔   |❌     |❌❔       |✔️❔     |❔      |❔          |❔       |
 | Lumia 735    |✔️    |✔️     |✔️     |✔️        |⚪   |✔️     |✔️         |✔️       |✔️      |✔️❔        |✔️❔     |
 | Lumia 730    |✔️    |✔️     |✔️     |✔️        |⚪   |✔️     |✔️         |✔️       |✔️      |✔️❔        |✔️❔     |
