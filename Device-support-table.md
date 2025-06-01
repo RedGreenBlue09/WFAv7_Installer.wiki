@@ -1,5 +1,3 @@
-# Device support table
-
 ## Devices / OS that can't boot
 
 | Device / OS                     | Reason                                |
