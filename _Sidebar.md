@@ -1,3 +1,6 @@
+# Windows 10 for ARMv7 Installer
+- [**Device support table**](https://github.com/RedGreenBlue09/WFAv7_Installer/wiki/Device-support-table)
+
 # Guide: Installing Windows 10 ARM on Lumia devices
 0. [**Introduction**](https://github.com/RedGreenBlue09/WFAv7_Installer/wiki/GUIDE:-Installing-Windows-10-ARM-on-Lumia-(manually))
 
