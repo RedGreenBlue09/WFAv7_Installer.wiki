@@ -62,3 +62,11 @@ Need a working HimaxTouch driver.
 | Lumia 525    |✔️❔  |✔️❔   |❌❔   |❔        |✔️❔     |❌❔ |❌     |❌❔       |❔       |❔      |❔          |❔       |
 | Lumia 520    |✔️    |✔️     |❔     |❔        |✔️❔     |❌   |❌     |❌❔       |❔       |❔      |❔          |❔       |
 | Lumia 435    |✔️    |✔️     |✔️     |✔️        |✔️       |❌   |❌     |✔️         |✔️       |❔      |❔          |❔       |
+
+### Things that don't work
+
++ Cellular (SIM/Mobile Data/Calling)
++ GPU driver don't install by default for Generic INF. It needs to be updated manually from safe mode.
++ USB OTG. Unsupported by the hardware of Lumias.
++ SD Card boot. SD Card is usable from Windows 10 ARM but you can't boot from it.
++ Brightness slider is only effective at 0% and 100%
