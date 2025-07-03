@@ -62,6 +62,7 @@ Need a working HimaxTouch driver.
 | Lumia 525    |✔️❔  |✔️❔   |❌❔   |❔        |✔️❔     |❌❔ |❌     |❌❔       |❔       |❔      |❔          |❔       |
 | Lumia 520    |✔️    |✔️     |❔     |❔        |✔️❔     |❌   |❌     |❌❔       |❔       |❔      |❔          |❔       |
 | Lumia 435    |✔️    |✔️     |✔️     |✔️        |✔️       |❌   |❌     |✔️         |✔️       |❔      |❔          |❔       |
+| Device       | Boot | Touch | Wi-Fi | Charging | Display | GPU | Sound | Bluetooth | Buttons | Camera | Microphone | Sensors 
 
 ### Things that don't work
 
