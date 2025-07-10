@@ -2,11 +2,9 @@
 
 To activate, open Windows PowerShell as Administrator and type these commands:
 ```
-slmgr.vbs /upk
-slmgr /ipk NPPR9-FWDCX-D2C8J-H872K-2YT43
-slmgr /skms kms.03k.org
+slmgr /ipk M7XTQ-FN8P6-TTKYV-9D4CC-J462D
+slmgr /skms kms.digiboy.ir
 slmgr /ato
-slmgr /skms zhang.yt
 ```
 
 # Remove "This build of Windows will expire soon"
