@@ -40,6 +40,9 @@ Need a working HimaxTouch driver.
 | Lumia 925T   |✔️❔  |❔     |❌❔   |❔        |✔️❔     |❔   |❌     |❌❔       |✔️❔     |❔      |❔          |❔       |
 | Lumia 920    |✔️    |✔️     |✔️     |❌        |✔️       |✔️   |⚪     |✔️         |✔️       |✔️❔    |❔          |❔       |
 | Lumia 920T   |✔️❔  |❔     |❌❔   |❔        |✔️❔     |❔   |❌     |❌❔       |✔️❔     |❔      |❔          |❔       |
+
+| Device       | Boot | Touch | Wi-Fi | Charging | Display | GPU | Sound | Bluetooth | Buttons | Camera | Microphone | Sensors |
+|--------------|------|-------|-------|----------|---------|-----|-------|-----------|---------|--------|------------|---------|
 | Lumia 830    |✔️    |✔️     |✔️     |✔️        |✔️       |✔️   |✔️     |✔️         |✔️       |✔️      |⚪❔        |✔️❔     |
 | Lumia 820    |✔️❔  |✔️❔   |❌❔   |❔        |✔️❔     |❔   |❌     |❌❔       |✔️❔     |❔      |❔          |❔       |
 | Lumia 735    |✔️    |✔️     |✔️     |✔️        |✔️       |⚪   |✔️     |✔️         |✔️       |✔️      |⚪❔        |✔️❔     |
@@ -50,6 +53,9 @@ Need a working HimaxTouch driver.
 | Lumia 640    |✔️    |✔️     |✔️     |✔️        |✔️       |✔️   |✔️     |✔️         |✔️       |✔️      |⚪❔        |✔️❔     |
 | Lumia 640 XL |✔️    |✔️     |✔️     |✔️        |✔️       |✔️   |✔️     |✔️         |✔️       |✔️      |⚪❔        |✔️❔     |
 | Lumia 638    |✔️❔  |✔️❔   |✔️❔   |✔️❔      |✔️❔     |✔️❔ |✔️❔   |✔️❔       |✔️❔     |❌❔    |⚪❔        |⚪❔     |
+
+| Device       | Boot | Touch | Wi-Fi | Charging | Display | GPU | Sound | Bluetooth | Buttons | Camera | Microphone | Sensors |
+|--------------|------|-------|-------|----------|---------|-----|-------|-----------|---------|--------|------------|---------|
 | Lumia 636    |✔️❔  |✔️❔   |✔️❔   |✔️❔      |✔️❔     |✔️❔ |✔️❔   |✔️❔       |✔️❔     |❌❔    |⚪❔        |⚪❔     |
 | Lumia 635    |✔️    |✔️     |✔️     |✔️        |✔️       |✔️   |✔️     |✔️         |✔️       |⚪      |⚪❔        |⚪❔     |
 | Lumia 630    |✔️    |✔️     |✔️     |✔️        |✔️       |✔️   |✔️     |✔️❔       |✔️❔     |⚪❔    |⚪❔        |⚪❔     |
@@ -60,9 +66,12 @@ Need a working HimaxTouch driver.
 | Lumia 532    |✔️    |✔️     |✔️     |✔️❔      |✔️       |❌   |❌❔   |✔️❔       |⚪       |⚪❔    |❔          |❔       |
 | Lumia 526    |✔️❔  |✔️❔   |❌❔   |❔        |✔️❔     |❌❔ |❌     |❌❔       |❔       |❔      |❔          |❔       |
 | Lumia 525    |✔️❔  |✔️❔   |❌❔   |❔        |✔️❔     |❌❔ |❌     |❌❔       |❔       |❔      |❔          |❔       |
+
+| Device       | Boot | Touch | Wi-Fi | Charging | Display | GPU | Sound | Bluetooth | Buttons | Camera | Microphone | Sensors |
+|--------------|------|-------|-------|----------|---------|-----|-------|-----------|---------|--------|------------|---------|
 | Lumia 520    |✔️    |✔️     |❔     |❔        |✔️❔     |❌   |❌     |❌❔       |❔       |❔      |❔          |❔       |
 | Lumia 435    |✔️    |✔️     |✔️     |✔️        |✔️       |❌   |❌     |✔️         |✔️       |⚪❔    |❔          |❔       |
-| Device       | Boot | Touch | Wi-Fi | Charging | Display | GPU | Sound | Bluetooth | Buttons | Camera | Microphone | Sensors 
+
 
 ### Things that don't work
 
