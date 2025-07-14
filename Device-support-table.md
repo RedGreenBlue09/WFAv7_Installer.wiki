@@ -43,7 +43,7 @@ Need a working HimaxTouch driver.
 | Lumia 830    |✔️    |✔️     |✔️     |✔️        |✔️       |✔️   |✔️     |✔️         |✔️       |✔️      |⚪❔        |✔️❔     |
 | Lumia 820    |✔️❔  |✔️❔   |❌❔   |❔        |✔️❔     |❔   |❌     |❌❔       |✔️❔     |❔      |❔          |❔       |
 | Lumia 735    |✔️    |✔️     |✔️     |✔️        |✔️       |⚪   |✔️     |✔️         |✔️       |✔️      |⚪❔        |✔️❔     |
-| Lumia 730    |✔️    |✔️     |✔️❔   |✔️❔      |✔️       |⚪❔ |✔️❔   |✔️❔       |✔️❔     |❌❔    |⚪❔        |⚪❔     |
+| Lumia 730    |✔️    |✔️     |✔️❔   |✔️❔      |✔️       |⚪❔ |✔️❔   |✔️❔       |✔️❔     |⚪❔    |⚪❔        |⚪❔     |
 | Lumia 720    |✔️❔  |✔️❔   |❌❔   |❔        |✔️❔     |❌❔ |❌     |❌❔       |✔️❔     |❔      |❔          |❔       |
 | Lumia 720T   |✔️❔  |❔     |❌❔   |❔        |✔️❔     |❌❔ |❌     |❌❔       |✔️❔     |❔      |❔          |❔       |
 | Lumia 650    |✔️    |✔️     |✔️❔   |✔️❔      |⚪       |❔   |✔️     |✔️❔       |✔️       |✔️❔    |❔          |❔       |
@@ -51,17 +51,17 @@ Need a working HimaxTouch driver.
 | Lumia 640 XL |✔️    |✔️     |✔️     |✔️        |✔️       |✔️   |✔️     |✔️         |✔️       |✔️      |⚪❔        |✔️❔     |
 | Lumia 638    |✔️❔  |✔️❔   |✔️❔   |✔️❔      |✔️❔     |✔️❔ |✔️❔   |✔️❔       |✔️❔     |❌❔    |⚪❔        |⚪❔     |
 | Lumia 636    |✔️❔  |✔️❔   |✔️❔   |✔️❔      |✔️❔     |✔️❔ |✔️❔   |✔️❔       |✔️❔     |❌❔    |⚪❔        |⚪❔     |
-| Lumia 635    |✔️    |✔️     |✔️     |✔️        |✔️       |✔️   |✔️     |✔️         |✔️       |❌      |⚪❔        |⚪❔     |
-| Lumia 630    |✔️    |✔️     |✔️     |✔️        |✔️       |✔️   |✔️     |✔️❔       |✔️❔     |❌❔    |⚪❔        |⚪❔     |
+| Lumia 635    |✔️    |✔️     |✔️     |✔️        |✔️       |✔️   |✔️     |✔️         |✔️       |⚪      |⚪❔        |⚪❔     |
+| Lumia 630    |✔️    |✔️     |✔️     |✔️        |✔️       |✔️   |✔️     |✔️❔       |✔️❔     |⚪❔    |⚪❔        |⚪❔     |
 | Lumia 625    |✔️    |✔️     |❌❔   |❔        |✔️❔     |❌   |❌     |❌❔       |✔️❔     |❔      |❔          |❔       |
 | Lumia 620    |✔️❔  |❔     |❌❔   |❔        |✔️❔     |❌❔ |❌     |❌❔       |✔️❔     |❔      |❔          |❔       |
 | Lumia 550    |✔️    |✔️     |✔️❔   |✔️        |⚪       |❔   |✔️     |✔️❔       |✔️❔     |✔️❔    |❔          |❔       |
-| Lumia 540    |✔️❔  |❌❔   |✔️❔   |❔        |✔️❔     |❌❔ |❌❔   |✔️❔       |✔️❔     |❔      |❔          |❔       |
-| Lumia 532    |✔️    |✔️     |✔️     |✔️❔      |✔️       |❌   |❌❔   |✔️❔       |⚪       |❔      |❔          |❔       |
+| Lumia 540    |✔️❔  |❌❔   |✔️❔   |❔        |✔️❔     |❌❔ |❌❔   |✔️❔       |✔️❔     |⚪❔    |❔          |❔       |
+| Lumia 532    |✔️    |✔️     |✔️     |✔️❔      |✔️       |❌   |❌❔   |✔️❔       |⚪       |⚪❔    |❔          |❔       |
 | Lumia 526    |✔️❔  |✔️❔   |❌❔   |❔        |✔️❔     |❌❔ |❌     |❌❔       |❔       |❔      |❔          |❔       |
 | Lumia 525    |✔️❔  |✔️❔   |❌❔   |❔        |✔️❔     |❌❔ |❌     |❌❔       |❔       |❔      |❔          |❔       |
 | Lumia 520    |✔️    |✔️     |❔     |❔        |✔️❔     |❌   |❌     |❌❔       |❔       |❔      |❔          |❔       |
-| Lumia 435    |✔️    |✔️     |✔️     |✔️        |✔️       |❌   |❌     |✔️         |✔️       |❔      |❔          |❔       |
+| Lumia 435    |✔️    |✔️     |✔️     |✔️        |✔️       |❌   |❌     |✔️         |✔️       |⚪❔    |❔          |❔       |
 | Device       | Boot | Touch | Wi-Fi | Charging | Display | GPU | Sound | Bluetooth | Buttons | Camera | Microphone | Sensors 
 
 ### Things that don't work
@@ -71,3 +71,4 @@ Need a working HimaxTouch driver.
 + USB OTG. Unsupported by the hardware of Lumias.
 + SD Card boot. SD Card is usable from Windows 10 ARM but you can't boot from it.
 + Brightness slider is only effective at 0% and 100%
++ Camera doesn't work by default for some devices. Applying [a fix from BetaWiki](https://betawiki.net/wiki/Windows_10_build_15035#Camera_functionality) seems to fix the issue.
